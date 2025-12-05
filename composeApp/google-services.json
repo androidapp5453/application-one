@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "63222011644",
+    "project_id": "nutrisport-479112",
+    "storage_bucket": "nutrisport-479112.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:63222011644:android:af646f5edbb7ba9cbbe979",
+        "android_client_info": {
+          "package_name": "org.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHeRsC9mDizHd5CKq0PHzTI7A5gclkuvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
